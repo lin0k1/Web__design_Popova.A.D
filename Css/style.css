@@ -175,7 +175,7 @@ img {
     display: flex;
     align-items: center;
 
-    background-image: url("images/banner.png");
+    background-image: url("../images/banner.png");
     background-position: center;
     background-size: cover;
 }
@@ -291,15 +291,15 @@ img {
 }
 
 .category-card--coloring {
-    background-image: url("images/category1.png");
+    background-image: url("../images/category1.png");
 }
 
 .category-card--markers {
-    background-image: url("images/category2.png");
+    background-image: url("../images/category2.png");
 }
 
 .category-card--pens {
-    background-image: url("images/category3.png");
+    background-image: url("../images/category3.png");
 }
 
 
